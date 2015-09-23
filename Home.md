@@ -25,13 +25,13 @@
 1. 設定が終わったら、[変更を保存]をクリックします。
 1. [再構築]を実行します。
 
-![・トラッキング...このブログのトラッキングを開始します。<br>・除外IPアドレス... トラッキングしないリモートIPアドレスを設定します。](https://github.com/morimasato/mt-plugin-fulltextsearch/wiki/images/fig1.png "新規登録")
+![・トラッキング...このブログのトラッキングを開始します。<br>・除外IPアドレス... トラッキングしないリモートIPアドレスを設定します。](https://github.com/morimasato/mt-plugin-accesscounter/wiki/images/fig1.gif "")
 
 ## アクセスカウントの確認
 
 ブログ記事の編集画面の右下に アクセスカウント が表示されています。
 
-![・トラッキング...このブログのトラッキングを開始します。<br>・除外IPアドレス... トラッキングしないリモートIPアドレスを設定します。](https://github.com/morimasato/mt-plugin-fulltextsearch/wiki/images/fig1.png "新規登録")
+![・トラッキング...このブログのトラッキングを開始します。<br>・除外IPアドレス... トラッキングしないリモートIPアドレスを設定します。](https://github.com/morimasato/mt-plugin-accesscounter/wiki/images/fig2.gif "")
 
 
 ## テンプレート編集
